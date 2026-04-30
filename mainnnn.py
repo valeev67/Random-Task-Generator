@@ -33,7 +33,7 @@ class RandomTaskGeneratorApp:
         self.update_history_listbox()
 
     def build_ui(self):
-        # Кнопка генерации задачи
+        #Кнопка генерации задачи
         ttk.Button(self.master, text="Сгенерировать задачу", command=self.generate_task) \
             .pack(pady=10)
 
